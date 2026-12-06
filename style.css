@@ -1,0 +1,126 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #263238;
+    margin: 0;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #263238;
+}
+
+.todo-container {
+    background: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    padding: 11px 15px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#themeBtn {
+    background: #263238;
+    margin-top: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+li span.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+/* Dark Theme */
+body.dark {
+    background: #121826;
+    color: #f1f5f9;
+}
+
+body.dark h1 {
+    color: #f1f5f9;
+}
+
+body.dark .todo-container {
+    background: #1e293b;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+body.dark input {
+    background: #334155;
+    color: white;
+    border-color: #475569;
+}
+
+body.dark input::placeholder {
+    color: #cbd5e1;
+}
+
+body.dark li {
+    border-bottom-color: #475569;
+}
+
+body.dark #themeBtn {
+    background: #facc15;
+    color: #1e293b;
+}
